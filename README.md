@@ -1,4 +1,4 @@
-### Hi there! 👋 I'm [Your Name]
+### Hi there! 👋 I'm Mahendra Febrian
 
 I'm a computer science student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
 
