@@ -2,9 +2,13 @@
 I'm a software engineering student who loves turning ideas into working apps and learning something new every day.
 
 🔭 Currently working on: _On holiday!_
+
 🌱 Currently learning: Kotlin
+
 💡 Interests: Application development, clean UI, and continuous learning
+
 💬 Ask me about: Computational thinking
+
 ⚡ Fun fact: Develop a new hobby in just several weeks.
 
 <!--
