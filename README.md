@@ -5,8 +5,8 @@
 I'm a software engineering student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
 
 - 🔭 **Currently working on:** _On holiday!_
-- 🌱 **Currently learning:** Building cleaner, faster applications across different platforms
-- 💡 **Interests:** Application development, problem-solving, and continuous learning
+- 🌱 **Currently learning:** Kotlin
+- 💡 **Interests:** Application development
 - 💬 **Ask me about:** Computational thinking
 - ⚡ **Fun fact:** Could develop a new hobby every several weeks
 
