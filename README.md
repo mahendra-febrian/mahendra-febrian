@@ -1,6 +1,6 @@
 ### Hi there! 👋 I'm Mahendra Febrian
 
-<img data-importer="image" align="right" src="https://raw.githubusercontent.com/mahendra-febrian/mahendra-febrian/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+<img data-importer="image" align="right" src="https://raw.githubusercontent.com/mahendra-febrian/mahendra-febrian/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=480&langs_count=5&theme=dracula&hide_border=false" height="225" alt="languages graph"  />
 
 I'm a software engineering student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
 
