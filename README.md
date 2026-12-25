@@ -1,5 +1,7 @@
 ### Hi there! 👋 I'm Mahendra Febrian
 
+<img align="right" width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahendra-febrian&layout=compact&hide_border=true" alt="Top Langs" />
+
 I'm a software engineering student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
 
 - 🔭 **Currently working on:** _On holiday!_
@@ -7,6 +9,8 @@ I'm a software engineering student and eternal learner who loves turning ideas i
 - 💡 **Interests:** Application development, problem-solving, and continuous learning
 - 💬 **Ask me about:** Computational thinking
 - ⚡ **Fun fact:** Could develop a new hobby every several weeks
+
+<br clear="right" />
 
 ---
 
