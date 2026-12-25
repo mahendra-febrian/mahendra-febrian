@@ -1,6 +1,6 @@
 ### Hi there! 👋 I'm Mahendra Febrian
 
-I'm a computer science student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
+I'm a software engineering student and eternal learner who loves turning ideas into working apps and exploring how software works under the hood. Always happy to collaborate or chat about code!
 
 - 🔭 **Currently working on:** _On holiday!_
 - 🌱 **Currently learning:** Building cleaner, faster applications across different platforms
